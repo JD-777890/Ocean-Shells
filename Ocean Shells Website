@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocean Shells | Coming Soon</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .glass {
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .ocean-gradient {
+      background: linear-gradient(
+        135deg,
+        #012a36 0%,
+        #014d64 35%,
+        #3aa6b9 70%,
+        #d9f3ff 100%
+      );
+    }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-white overflow-x-hidden">
+
+  <!-- HERO SECTION -->
+  <section class="min-h-screen ocean-gradient flex items-center justify-center px-6 py-16">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+
+      <!-- LEFT CONTENT -->
+      <div>
+        <p class="uppercase tracking-[0.3em] text-cyan-200 text-sm mb-4">
+          Eco-Luxury Perfume Brand
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+          Ocean Shells
+        </h1>
+
+        <p class="text-lg md:text-xl text-cyan-50 leading-relaxed mb-8 max-w-xl">
+          Inspired by coastal botanicals and crafted with Sea Lavender,
+          Driftwood, and Citrus extracts — Ocean Shells captures the serenity
+          of the ocean in a seashell-shaped perfume bottle.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mb-10">
+          <a href="#subscribe"
+            class="bg-white text-slate-900 px-7 py-3 rounded-full font-semibold hover:bg-cyan-100 transition duration-300">
+            Notify Me
+          </a>
+
+          <a href="#story"
+            class="border border-white/50 px-7 py-3 rounded-full font-medium hover:bg-white/10 transition duration-300">
+            Our Story
+          </a>
+        </div>
+
+        <div class="flex items-center gap-6 text-sm text-cyan-100">
+          <div>🌿 Natural Ingredients</div>
+          <div>♻ Sustainable Elegance</div>
+          <div>🐚 Coastal Inspired</div>
+        </div>
+      </div>
+
+      <!-- RIGHT CARD -->
+      <div class="glass rounded-3xl p-8 md:p-10 shadow-2xl">
+        <div class="text-center">
+          <div class="text-7xl mb-6">🐚</div>
+
+          <h2 class="text-3xl font-bold mb-4">
+            Coming Soon
+          </h2>
+
+          <p class="text-cyan-100 mb-8 leading-relaxed">
+            A new wave of chemical-free fragrances for conscious consumers
+            who seek authenticity without compromise.
+          </p>
+
+          <!-- EMAIL FORM -->
+          <form id="subscribe" class="space-y-4">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="w-full px-5 py-4 rounded-xl bg-white/10 border border-white/20 placeholder:text-cyan-100 text-white focus:outline-none focus:ring-2 focus:ring-cyan-300"
+              required
+            />
+
+            <button
+              type="submit"
+              class="w-full bg-cyan-300 text-slate-900 font-semibold py-4 rounded-xl hover:bg-cyan-200 transition duration-300"
+            >
+              Join the Waitlist
+            </button>
+          </form>
+
+          <p class="text-xs text-cyan-100 mt-4">
+            Be the first to experience Ocean Shells.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section id="story" class="bg-slate-950 py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Our Story
+        </h2>
+
+        <div class="w-24 h-1 bg-cyan-300 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1200&auto=format&fit=crop"
+            alt="Founder"
+            class="rounded-3xl shadow-2xl object-cover h-[450px] w-full"
+          />
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-semibold mb-6 text-cyan-200">
+            Meet the Founder
+          </h3>
+
+          <p class="text-slate-300 leading-relaxed mb-6 text-lg">
+            Hi, I’m <span class="text-white font-semibold">Jainika Deshpande</span>,
+            a Class 11 student and IIT-JEE aspirant with a passion for innovation,
+            sustainability, and creativity.
+          </p>
+
+          <p class="text-slate-300 leading-relaxed mb-6">
+            Ocean Shells was born from my love for the ocean and the belief
+            that luxury should never come at the cost of nature. I wanted to
+            create perfumes that feel elegant, fresh, and authentic while
+            staying gentle on both people and the environment.
+          </p>
+
+          <p class="text-slate-300 leading-relaxed">
+            Every fragrance is inspired by the calmness of coastal life and
+            crafted to deliver a clean, natural, and memorable experience.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="bg-gradient-to-b from-slate-900 to-slate-950 py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          How It Works
+        </h2>
+
+        <p class="text-slate-400 max-w-2xl mx-auto">
+          Ocean Shells combines nature, sustainability, and craftsmanship
+          into every bottle.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- STEP 1 -->
+        <div class="glass p-8 rounded-3xl text-center">
+          <div class="text-5xl mb-5">🌊</div>
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Inspired by Nature
+          </h3>
+
+          <p class="text-slate-300 leading-relaxed">
+            We source inspiration from coastal botanicals and ocean serenity
+            to craft refreshing signature scents.
+          </p>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="glass p-8 rounded-3xl text-center">
+          <div class="text-5xl mb-5">🌿</div>
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Natural Ingredients
+          </h3>
+
+          <p class="text-slate-300 leading-relaxed">
+            Each perfume is made using cleaner and more sustainable extracts
+            like Sea Lavender, Driftwood, and Citrus.
+          </p>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="glass p-8 rounded-3xl text-center">
+          <div class="text-5xl mb-5">🐚</div>
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Elegant Experience
+          </h3>
+
+          <p class="text-slate-300 leading-relaxed">
+            Packaged in a seashell-shaped bottle designed to reflect the
+            beauty and calmness of the ocean.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-20 px-6 bg-slate-950">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">
+        Get in Touch
+      </h2>
+
+      <p class="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
+        Want to collaborate, know more, or stay connected before launch?
+        We'd love to hear from you.
+      </p>
+
+      <a href="mailto:hello@oceanshells.com"
+        class="inline-block bg-cyan-300 text-slate-900 px-10 py-4 rounded-full font-semibold hover:bg-cyan-200 transition duration-300 shadow-lg">
+        Contact Us
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-8 text-center text-slate-500 text-sm bg-slate-950">
+    © 2026 Ocean Shells. All rights reserved.
+  </footer>
+
+</body>
+</html>
